@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El mundo FL❀RAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="#Inicio" class="logo">El mundo FL❀RAL</a>
+            <nav>
+                <a href="#Quiénes-Somos">Quiénes somos</a>
+                <a href="#Productos-y-Servicios">Productos y servicios</a>
+                <a href="#Contacto">Contacto</a>
+                <a href="#Trabaja-con-Nosotros">Trabaja con nosotros</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="Inicio">
+        <h1>Siempre hay flores <br>para aquellos que quieren verlas</h1>
+        <button onclick="window.location.href='#Productos-y-Servicios';">Descubre la colección</button>
+    </section>
+
+    <section id="Quiénes-Somos">
+        <div class="container">
+            <div class="img-container">
+                <table class="tabla">
+                    <tr>
+                        <td><img src="Imágenes/equipo.jpg" alt="Imagen1" width="220" height="150"></td>
+                        <td><img src="Imágenes/equipo2.jpg" alt="Imagen2" width="220" height="150"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <video width="445" height="250" controls>
+                                <source src="Imágenes/vídeo.mp4">
+                            </video>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="texto">
+                <h2>Somos <span class="color-acento">El mundo FL❀RAL</span></h2>
+                <p>En El mundo FL❀RAL convertimos flores en emociones. Somos una tienda online especializada en
+                    ramos frescos y elegantes para cada ocasión. Seleccionamos las mejores flores para garantizar
+                    calidad, belleza y durabilidad en cada arreglo. Nuestro equipo diseña con pasión ramos únicos que
+                    transmiten amor y alegría. Ofrecemos entrega rápida y segura para que tu sorpresa llegue perfecta.
+                    Creemos en el poder de las flores para hacer momentos inolvidables. Explora nuestra colección y
+                    encuentra el ramo ideal. ¡Haz tu pedido hoy y regala emociones con cada pétalo! 💐✨</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="Productos-y-Servicios">
+        <div class="container">
+            <h2>Nuestros Ramos</h2>
+            <div class="Productos">
+                <table>
+                    <tr>
+                        <td>
+                            <img src="Imágenes/Ramopreservadoamanecer.png" class="zoom-img" alt="Imagen con zoom">
+                            <p>Ramo Preservado Amanecer<br>145€ IVA incl.</p>
+                        </td>
+                        <td>
+                            <img src="Imágenes/Ramopreservadoburdeos.png" class="zoom-img" alt="Imagen con zoom">
+                            <p>Ramo Preservado Burdeos<br>160€ IVA incl.</p>
+                        </td>
+                        <td>
+                            <img src="Imágenes/Ramopreservadoclara.png" class="zoom-img" alt="Imagen con zoom">
+                            <p>Ramo Preservado Clara<br>135€ IVA incl.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="Imágenes/Ramodulceamor.png" class="zoom-img" alt="Imagen con zoom">
+                            <p>Ramo Dulce Amor<br>120€ IVA incl.</p>
+                        </td>
+                        <td>
+                            <img src="Imágenes/Ramoeternaprimavera.png" class="zoom-img" alt="Imagen con zoom">
+                            <p>Ramo Eterna Primera<br>172€ IVA incl.</p>
+                        </td>
+                        <td>
+                            <img src="Imágenes/Ramogrislavanda.png" class="zoom-img" alt="Imagen con zoom">
+                            <p>Ramo Gris Lavanda<br>169€ IVA incl.</p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="Contacto">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="tabla-container">
+                <table>
+                    <tr>
+                        <td>
+                            <h3>Dirección</h3>🌹Calle amapola, 7<br>29014 Málaga<br>España<br>
+                            <h3>Correo electrónico</h3>🌻contacto@elmundofloral.com
+                        </td>
+                    </tr>
+                </table>
+                <table>
+                    <tr>
+                        <td>
+                            <h3>Solicitud de información</h3>
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre"><br><br>
+
+                            <label for="email1">Correo electrónico:</label>
+                            <input type="email" id="email1" name="email"><br><br>
+
+                            <label for="telefono">Teléfono:</label>
+                            <input type="tel" id="telefono" name="telefono"><br><br>
+
+                            <label for="mensaje">Comentarios:</label><br>
+                            <textarea id="mensaje" name="mensaje" rows="4" cols="50"></textarea><br><br>
+
+                            <button>Enviar</button>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="Trabaja-con-Nosotros">
+        <h2>Trabaja con nosotros</h2>
+        <div class="form-container">
+            <div class="Izquierda">
+                <fieldset>
+                    <legend>
+                        <h3>Datos Personales</h3>
+                    </legend>
+                    <label>Nombre: <input type="text" name="nombre" required></label><br>
+                    <label>Apellidos: <input type="text" name="apellidos" required></label><br>
+                    <label>DNI: <input type="text" name="dni" required></label><br>
+                    <label>Sexo:
+                        <select name="sexo" required>
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </label><br>
+                    <label>Fecha de nacimiento: <input type="date" name="fecha_nacimiento" required></label><br>
+                    <label>Ciudad: <input type="text" name="ciudad" required></label><br>
+                    <label>Nacionalidad: <input type="text" name="nacionalidad" required></label><br>
+                    <label>Código Postal: <input type="text" name="codigo_postal" required></label><br>
+                    <label>Teléfono: <input type="tel" name="telefono" required></label><br>
+                    <label>Email: <input type="email" name="email" required></label>
+                </fieldset><br>
+            </div>
+
+            <div class="Derecha">
+                <fieldset>
+                    <legend>
+                        <h3>Formación</h3>
+                    </legend>
+                    <label>Titulación: <input type="text" name="titulacion" required></label><br>
+                    <label>Año de inicio: <input type="number" name="inicio" min="1900" max="2025" required></label><br>
+                    <label>Año de finalización: <input type="number" name="fin" min="1900" max="2025" required></label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>
+                        <h3>Idiomas</h3>
+                    </legend>
+                    <label>Idioma: <input type="text" name="idioma" required></label><br>
+                    <label>Hablado:
+                        <select name="hablado">
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="excelente">Excelente</option>
+                            <option value="bien">Bien</option>
+                            <option value="regular">Regular</option>
+                            <option value="nada">Nada</option>
+                        </select>
+                    </label><br>
+                    <label>Leído:
+                        <select name="leido">
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="excelente">Excelente</option>
+                            <option value="bien">Bien</option>
+                            <option value="regular">Regular</option>
+                            <option value="nada">Nada</option>
+                        </select>
+                    </label><br>
+                    <label>Escrito:
+                        <select name="escrito">
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="excelente">Excelente</option>
+                            <option value="bien">Bien</option>
+                            <option value="regular">Regular</option>
+                            <option value="nada">Nada</option>
+                        </select>
+                    </label>
+                </fieldset><br>
+            </div>
+        </div>
+        <div>
+            <button>Enviar</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-section">
+            <h3>También puedes visitarnos en</h3>
+            <div class="social-icons">
+                <a href="https://www.whatsapp.com/?lang=es_LA" target="_blank">
+                    <img src="Imágenes/whatsapp.jpg" alt="WhattsApp" class="social-icon">
+                </a>
+                <a href="https://www.facebook.com/?locale=es_ES" target="_blank">
+                    <img src="Imágenes/facebook.jpg" alt="Facebook" class="social-icon">
+                </a>
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="Imágenes/instagram.jpg" alt="Instagram" class="social-icon">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
